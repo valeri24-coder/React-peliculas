@@ -1,0 +1,33 @@
+body{
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.imagenes{
+    display: flex;
+}
+.imagen1{
+    width: 10%;
+    margin-top: 1%;
+}
+.imagen2{
+    width: 6%;
+    position: absolute;
+    right: 130px;
+}
+.cerrarsesi{
+    width: 100px;
+    height: 40px;
+    background-color: rgb(153, 4, 4);
+    position: absolute;
+    right: 10px;
+    margin-top: 1.7%;
+    padding: 10px;
+}
+.cerrarsesi:hover{
+    background-color: red;
+}

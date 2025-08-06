@@ -1,0 +1,29 @@
+body{
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.nombre{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 13%;
+    color: white;
+    font-size: 25px;
+}
+.arriba{
+    display: flex;
+}
+.logito{
+    width: 30%;
+    margin-top: 8%;
+    margin-left: 20px;
+}
+.ti{
+    color: white;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 3.5%;
+}

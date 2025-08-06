@@ -1,0 +1,22 @@
+body{
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.contenedorPeliculas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px;
+  padding: 5%;
+}
+
+.pelicula-card img {
+  width: 100%;
+  height: 90%;
+  object-fit: contain; 
+}
+

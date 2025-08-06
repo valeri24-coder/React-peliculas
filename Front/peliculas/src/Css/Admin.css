@@ -1,0 +1,121 @@
+body {
+    background-color: black;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.titulo3 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #1c1c1c;
+    border: 1px solid #2e2e2e;
+    color: #ffffff;
+}
+
+.tabla th,
+.tabla td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #2e2e2e;
+}
+.tabla td button:first-child {
+    margin-right: 10px;
+}
+.tabla thead {
+    background-color: #2b2b2b;
+}
+.tabla tbody tr:nth-child(even) {
+    background-color: #252525;
+}
+.tabla tbody tr:hover {
+    background-color: #2c2c2c;
+}
+.boton-editar {
+    font-size: 15px;
+    background-color: #2ecc71;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.boton-editar:hover {
+    background-color: #27ae60;
+}
+
+.boton-eliminar {
+    font-size: 15px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.boton-eliminar:hover {
+    background-color: #c0392b;
+}
+.boton-crear {
+    font-size: 20px;
+    background-color: #2ecc71;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+.boton-crear:hover {
+    background-color: #27ae60;
+}
+.boton-cancelar {
+    font-size: 15px;
+    background-color: #7f8c8d;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin-left: 8px;
+    gap: 8px;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.boton-cancelar:hover {
+    background-color: #95a5a6;
+}
+input[type="text"] {
+    padding: 8px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background-color: #1e1e1e;
+    color: #fff;
+    width: 100%;
+}
+
+input[type="text"]::placeholder {
+    color: #aaa;
+}
+
+.mr-2 {
+    margin-right: 15px;
+}
+
+button {
+    transition: background-color 0.3s ease;
+}
